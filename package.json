@@ -1,0 +1,17 @@
+{
+  "name": "server-manage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multiplayer room server for the platform shooter. Eh project sirf networking layi hai, game toon bilkul alag hai.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
